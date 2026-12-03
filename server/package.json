@@ -1,0 +1,19 @@
+{
+  "name": "motobond-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node src/seed.js",
+    "test": "node --test ../tests/inventory.test.mjs ../tests/backend.test.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "mongoose": "^8.24.11",
+    "morgan": "^1.12.1"
+  }
+}

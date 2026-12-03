@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /employee
+Disallow: /workspace
+Disallow: /admin
+Disallow: /api
